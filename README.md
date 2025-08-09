@@ -1,10 +1,10 @@
 # House Cleaning Accountability App
 
-A local web application designed to help ADHD users stay accountable for cleaning their house through visual progress tracking, daily reminders, motivational elements, and straightforward navigation.
+A local web application designed to help users stay accountable for cleaning their house through visual progress tracking, daily reminders, motivational elements, and straightforward navigation.
 
 ## Features
 
-### 🎯 ADHD-Friendly Design
+### 🎯 -Friendly Design
 - **Visual Progress Tracking**: Color-coded progress bars (green for 8+, yellow for 5-7, red for <5)
 - **Gamification**: Streak counter for consecutive days of uploads
 - **Motivational Elements**: Daily inspirational quotes
@@ -83,7 +83,7 @@ http://localhost:5000
 3. **Task Completion**: Check off completed tasks from the generated todo list
 4. **Progress Tracking**: View your progress over time with charts and history
 
-### Features for ADHD Users
+### Features for Users
 - **One Upload Per Day**: Prevents overwhelm by limiting uploads to one per room per day
 - **Visual Feedback**: Color-coded progress bars and status indicators
 - **Streak Tracking**: Motivational streak counter for consistent usage
